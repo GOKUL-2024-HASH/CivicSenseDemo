@@ -1,0 +1,92 @@
+[
+    {
+        "rank": 1,
+        "dept": "Department of Drinking Water and Sanitation",
+        "issues": 12,
+        "points": 3600,
+        "satisfaction": 4.1,
+        "pointsPerIssue": 300,
+        "emoji": ""
+    },
+    {
+        "rank": 2,
+        "dept": "Jharkhand Bijli Vitran Nigam Limited (JBVNL)",
+        "issues": 4,
+        "points": 1200,
+        "satisfaction": 3.8,
+        "pointsPerIssue": 300,
+        "emoji": ""
+    },
+    {
+        "rank": 3,
+        "dept": "Ranchi Municipal Corporation (RMC)",
+        "issues": 3,
+        "points": 900,
+        "satisfaction": 4.2,
+        "pointsPerIssue": 300,
+        "emoji": ""
+    },
+    {
+        "rank": 4,
+        "dept": "Road Construction Department",
+        "issues": 2,
+        "points": 600,
+        "satisfaction": 3.5,
+        "pointsPerIssue": 300,
+        "emoji": ""
+    },
+    {
+        "rank": 5,
+        "dept": "Department of Police, State Government",
+        "issues": 2,
+        "points": 600,
+        "satisfaction": 4.0,
+        "pointsPerIssue": 300,
+        "emoji": ""
+    },
+    {
+        "rank": 6,
+        "dept": "Local Block Development Office (BDO)",
+        "issues": 2,
+        "points": 600,
+        "satisfaction": 3.6,
+        "pointsPerIssue": 300,
+        "emoji": ""
+    },
+    {
+        "rank": 7,
+        "dept": "The Central Public Works Department (CPWD)",
+        "issues": 1,
+        "points": 300,
+        "satisfaction": 4.3,
+        "pointsPerIssue": 300,
+        "emoji": ""
+    },
+    {
+        "rank": 8,
+        "dept": "Rural Development Department Special Division",
+        "issues": 1,
+        "points": 300,
+        "satisfaction": 3.2,
+        "pointsPerIssue": 300,
+        "emoji": ""
+    },
+    {
+        "rank": 9,
+        "dept": "Jharkhand State Disaster Management Authority",
+        "issues": 1,
+        "points": 300,
+        "satisfaction": 4.5,
+        "pointsPerIssue": 300,
+        "emoji": ""
+    },
+    {
+        "rank": 10,
+        "dept": "Rural Engineering Organization (REO)",
+        "issues": 2,
+        "points": 600,
+        "satisfaction": 2.8,
+        "pointsPerIssue": 300,
+        "emoji": ""
+    }
+]

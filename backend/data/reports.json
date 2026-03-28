@@ -1,0 +1,277 @@
+[
+    {
+        "id": "ISS-2025-031",
+        "title": "Pothole in Main Road",
+        "department": "The Central Public Works Department (CPWD)",
+        "type": "Citizen Reported Issue",
+        "status": "confirmed fake",
+        "priority": "Medium",
+        "confidenceLevel": "85%",
+        "location": "Ward 14, MG Road, Mogappair West, Chennai, Tamil Nadu 600037",
+        "detectedDate": "2025-09-24",
+        "gpsCoords": "13.08427, 80.16701",
+        "populationAffected": 1590,
+        "description": "Large potholes making road unsafe for vehicles",
+        "reportedDate": "2025-09-24",
+        "reporter": "Subha",
+        "issueId": 31,
+        "imageUrl": "http://localhost:5000/api/images/fake-reports/ai_large_pothole_city_street.jpg",
+        "imageMeta": {
+            "size": "524kb",
+            "resolution": "1280x720",
+            "format": "JPEG"
+        },
+        "analysis": {
+            "aiGenerated": "No",
+            "indicators": [
+                "Matches reverse searched credentials",
+                "GPS metadata does not matches location",
+                "Digital artifact anomalies detected"
+            ],
+            "mismatch": "84.89.00% difference",
+            "duplicateDetection": {
+                "found": "Yes",
+                "source": "Google"
+            }
+        },
+        "investigation": {
+            "investigator": "First Level Fake Detector",
+            "team": "Fake Detection Unit",
+            "date": "2025-09-24",
+            "conclusion": "Image sourced from different location and time. Attempt to create false urgency.",
+            "actionTaken": "Report flagged and removed"
+        },
+        "userProfile": {
+            "accountAge": "2 years",
+            "previousReports": 3,
+            "suspiciousActivity": "No"
+        },
+        "workflow": {
+            "assignedTo": "Not Assigned",
+            "assignedDate": "2025-09-24",
+            "deadline": "2025-09-24",
+            "progress": 5,
+            "estimatedCompletion": "Yet to be Predicted"
+        }
+    },
+    {
+        "id": "ISS-2024-045",
+        "title": "Fake Road Damage Report",
+        "department": "Road Construction Department",
+        "type": "AI Generated Image",
+        "status": "confirmed fake",
+        "confidenceLevel": "95%",
+        "location": "123 Main Street, Ward 9, Downtown Ranchi",
+        "detectedDate": "2024-01-16",
+        "reporter": "Anonymous User",
+        "issueId": 4,
+        "imageUrl": "http://localhost:5000/api/images/fake-reports/Fake_Road_Damage_Report.jpeg",
+        "gpsCoords": "23.3607, 85.3250",
+        "imageMeta": {
+            "size": "342kb",
+            "resolution": "1920x1080",
+            "format": "JPEG"
+        },
+        "analysis": {
+            "aiGenerated": "Yes",
+            "indicators": [
+                "Unusual lighting patterns",
+                "Metadata inconsistencies",
+                "Digital artifacts"
+            ],
+            "mismatch": "2.44% difference",
+            "duplicateDetection": {
+                "found": "No",
+                "source": "Stock photo website"
+            }
+        },
+        "investigation": {
+            "investigator": "Sarah Mitchell",
+            "team": "Data Integrity Team",
+            "date": "2024-01-16",
+            "conclusion": "AI generated image with location spoofing. Likely test of system vulnerabilities.",
+            "actionTaken": "Report flagged and removed. User account flagged for monitoring."
+        },
+        "userProfile": {
+            "accountAge": "1 day",
+            "previousReports": 0,
+            "suspiciousActivity": "Yes"
+        }
+    },
+    {
+        "id": "ISS-2024-089",
+        "title": "Duplicate Water Supply Complaint",
+        "department": "Department of Drinking Water and Sanitation",
+        "type": "Duplicate Content",
+        "status": "confirmed fake",
+        "confidenceLevel": "92%",
+        "location": "Ward 12, Ranchi",
+        "detectedDate": "2024-02-03",
+        "reporter": "Rajesh Kumar",
+        "issueId": 1,
+        "imageUrl": "http://localhost:5000/api/images/fake-reports/Duplicate_Water_Supply_Complaint.jpeg",
+        "gpsCoords": "23.3441, 85.3096",
+        "imageMeta": {
+            "size": "156kb",
+            "resolution": "1280x720",
+            "format": "JPEG"
+        },
+        "analysis": {
+            "aiGenerated": "No",
+            "indicators": [
+                "Exact text match with previous report",
+                "Same image used multiple times",
+                "Suspicious timing pattern"
+            ],
+            "mismatch": "0.12% difference",
+            "duplicateDetection": {
+                "found": "Yes",
+                "source": "Previous report ISS-2024-023"
+            }
+        },
+        "investigation": {
+            "investigator": "Amit Sharma",
+            "team": "Content Verification Team",
+            "date": "2024-02-03",
+            "conclusion": "Duplicate report with minor modifications. Likely attempt to escalate resolved issue.",
+            "actionTaken": "Report merged with original. User contacted for clarification."
+        },
+        "userProfile": {
+            "accountAge": "2 days",
+            "previousReports": 1,
+            "suspiciousActivity": "Yes"
+        }
+    },
+    {
+        "id": "ISS-2024-112",
+        "title": "Fabricated Streetlight Malfunction",
+        "department": "Jharkhand Bijli Vitaran Nigam Limited (JBVNL)",
+        "type": "Manipulated Image",
+        "status": "under review",
+        "confidenceLevel": "78%",
+        "location": "Ward 29, Sakchi Chowk, Jamshedpur",
+        "detectedDate": "2024-02-15",
+        "reporter": "Priya Singh",
+        "issueId": 11,
+        "imageUrl": "http://localhost:5000/api/images/fake-reports/Fabricated_Streetlight_Malfunction.jpeg",
+        "gpsCoords": "22.8050, 86.2050",
+        "imageMeta": {
+            "size": "278kb",
+            "resolution": "1600x1200",
+            "format": "JPEG"
+        },
+        "analysis": {
+            "aiGenerated": "No",
+            "indicators": [
+                "Photo editing software traces",
+                "Inconsistent shadows",
+                "Color temperature anomalies"
+            ],
+            "mismatch": "1.89% difference",
+            "duplicateDetection": {
+                "found": "No",
+                "source": null
+            }
+        },
+        "investigation": {
+            "investigator": "Ravi Verma",
+            "team": "Technical Analysis Unit",
+            "date": "2024-02-15",
+            "conclusion": "Image shows signs of digital manipulation. Physical verification required.",
+            "actionTaken": "Field team dispatched for on-site verification."
+        },
+        "userProfile": {
+            "accountAge": "15 days",
+            "previousReports": 3,
+            "suspiciousActivity": "No"
+        }
+    },
+    {
+        "id": "ISS-2024-156",
+        "title": "False Garbage Collection Report",
+        "department": "Ranchi Municipal Corporation (RMC)",
+        "type": "Misleading Information",
+        "status": "confirmed fake",
+        "confidenceLevel": "88%",
+        "location": "Upper Bazar, Ward 34, Ranchi",
+        "detectedDate": "2024-03-08",
+        "reporter": "Anonymous User",
+        "issueId": 9,
+        "imageUrl": "http://localhost:5000/api/images/fake-reports/False_Garbage_Collection.jpeg",
+        "gpsCoords": "23.3684, 85.3251",
+        "imageMeta": {
+            "size": "445kb",
+            "resolution": "2048x1536",
+            "format": "JPEG"
+        },
+        "analysis": {
+            "aiGenerated": "No",
+            "indicators": [
+                "Image from different location",
+                "Timestamp manipulation",
+                "Weather data mismatch"
+            ],
+            "mismatch": "3.67% difference",
+            "duplicateDetection": {
+                "found": "Yes",
+                "source": "Social media post from different city"
+            }
+        },
+        "investigation": {
+            "investigator": "Neha Gupta",
+            "team": "Verification Squad",
+            "date": "2024-03-08",
+            "conclusion": "Image sourced from different location and time. Attempt to create false urgency.",
+            "actionTaken": "Report removed. Cross-verification protocols enhanced."
+        },
+        "userProfile": {
+            "accountAge": "3 days",
+            "previousReports": 0,
+            "suspiciousActivity": "Yes"
+        }
+    },
+    {
+        "id": "ISS-2024-203",
+        "title": "Synthetic Pothole Image",
+        "department": "Road Construction Department",
+        "type": "AI Generated Image",
+        "status": "confirmed fake",
+        "confidenceLevel": "96%",
+        "location": "Ward 4, Main Road, Ranchi",
+        "detectedDate": "2024-03-22",
+        "reporter": "Test Account",
+        "issueId": 4,
+        "imageUrl": "http://localhost:5000/api/images/fake-reports/Gemini_Generated_Image_23nzbs23nzbs23nz.jpeg",
+        "gpsCoords": "23.3607, 85.3250",
+        "imageMeta": {
+            "size": "198kb",
+            "resolution": "1024x768",
+            "format": "JPEG"
+        },
+        "analysis": {
+            "aiGenerated": "Yes",
+            "indicators": [
+                "Perfect geometric patterns",
+                "Unrealistic lighting",
+                "Missing depth information"
+            ],
+            "mismatch": "4.23% difference",
+            "duplicateDetection": {
+                "found": "No",
+                "source": null
+            }
+        },
+        "investigation": {
+            "investigator": "Vikash Kumar",
+            "team": "Fake Detection Unit",
+            "date": "2024-03-22",
+            "conclusion": "Clearly AI-generated content. Part of system testing or malicious submission.",
+            "actionTaken": "Account suspended. AI detection algorithms updated."
+        },
+        "userProfile": {
+            "accountAge": "0 days",
+            "previousReports": 0,
+            "suspiciousActivity": "Yes"
+        }
+    }
+]

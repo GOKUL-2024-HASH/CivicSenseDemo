@@ -1,0 +1,37 @@
+[
+    {
+        "name": "Public Works",
+        "issuesHandled": 89,
+        "issuesResolved": 89,
+        "satisfaction": 4.2,
+        "points": 2845
+    },
+    {
+        "name": "Electrical",
+        "issuesHandled": 67,
+        "issuesResolved": 67,
+        "satisfaction": 4.0,
+        "points": 2156
+    },
+    {
+        "name": "Sanitation",
+        "issuesHandled": 54,
+        "issuesResolved": 47,
+        "satisfaction": 3.8,
+        "points": 1934
+    },
+    {
+        "name": "Water Supply",
+        "issuesHandled": 43,
+        "issuesResolved": 42,
+        "satisfaction": 4.1,
+        "points": 1823
+    },
+    {
+        "name": "Parks & Recreation",
+        "issuesHandled": 32,
+        "issuesResolved": 28,
+        "satisfaction": 3.9,
+        "points": 1567
+    }
+]

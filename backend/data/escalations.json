@@ -1,0 +1,195 @@
+[
+    
+    {
+        "id": "ESC-2024-001",
+        "issueId": 1,
+        "title": "Water Main Break - Emergency Response",
+        "severity": "Critical",
+        "status": "Active",
+        "department": "Ranchi Municipal Corporation (RMC)",
+        "transferredTo": "Department of Drinking Water and Sanitation",
+        "escalatedBy": "SeethaRani Kumari",
+        "escalatedDate": "2024-01-17T08:30:00Z",
+        "reason": "SLA breach - Critical infrastructure failure",
+        "timeline": [
+            {
+                "action": "Issue reported by citizen",
+                "department": "System",
+                "timestamp": "2024-01-17T06:00:00Z",
+                "icon": "report"
+            },
+            {
+                "action": "Assigned to Department of Drinking Water and Sanitation",
+                "department": "Department of Drinking Water and Sanitation",
+                "timestamp": "2024-01-17T06:15:00Z",
+                "icon": "assign"
+            },
+            {
+                "action": "Escalated due to SLA breach and severity",
+                "department": "Jharkhand State Disaster Management Authority",
+                "timestamp": "2024-01-17T08:30:00Z",
+                "icon": "escalate"
+            },
+            {
+                "action": "Emergency response team deployed",
+                "department": "Jharkhand State Disaster Management Authority",
+                "timestamp": "2024-01-17T08:45:00Z",
+                "icon": "deploy"
+            }
+        ],
+        "populationAffected": 2000,
+        "location": "Ward 12, Ranchi"
+    },
+    {
+        "id": "ESC-2024-002",
+        "issueId": 4,
+        "title": "Major Road Infrastructure Failure",
+        "severity": "High",
+        "status": "Active",
+        "department": "Jharkhand State Disaster Management Authority",
+        "transferredTo": "Road Construction Department",
+        "escalatedBy": "Rajesh Kumar",
+        "escalatedDate": "2024-01-15T14:20:00Z",
+        "reason": "Permission contstraints- Department level resolution",
+        "timeline": [
+            {
+                "action": "Issue reported by citizen",
+                "department": "System",
+                "timestamp": "2024-01-15T10:00:00Z",
+                "icon": "report"
+            },
+            {
+                "action": "Assigned to Road Construction Department",
+                "department": "Road Construction Department",
+                "timestamp": "2024-01-15T10:30:00Z",
+                "icon": "assign"
+            },
+            {
+                "action": "Field assessment completed",
+                "department": "Road Construction Department",
+                "timestamp": "2024-01-15T13:00:00Z",
+                "icon": "assess"
+            },
+            {
+                "action": "Escalated due to safety concerns",
+                "department": "Jharkhand State Disaster Management Authority",
+                "timestamp": "2024-01-15T14:20:00Z",
+                "icon": "escalate"
+            },
+            {
+                "action": "Emergency repair crew mobilized",
+                "department": "Jharkhand State Disaster Management Authority",
+                "timestamp": "2024-01-15T15:00:00Z",
+                "icon": "deploy"
+            }
+        ],
+        "populationAffected": 5000,
+        "location": "Main Road, Ranchi"
+    },
+    {
+        "id": "ESC-2024-003",
+        "issueId": 7,
+        "title": "Sewer System Emergency Response",
+        "severity": "High",
+        "status": "Resolved",
+        "department": "Department of Drinking Water and Sanitation (DDWS)",
+        "transferredTo": "Ranchi Municipal Corporation (RMC)",
+        "escalatedBy": "Dr. Amit Singh",
+        "escalatedDate": "2024-01-10T11:30:00Z",
+        "reason": "Public health risk - Environmental hazard",
+        "resolvedDate": "2024-01-12T16:00:00Z",
+        "timeline": [
+            {
+                "action": "Issue reported by citizen",
+                "department": "System",
+                "timestamp": "2024-01-08T09:00:00Z",
+                "icon": "report"
+            },
+            {
+                "action": "Assigned to Department of Drinking Water and Sanitation (DDWS)",
+                "department": "Department of Drinking Water and Sanitation (DDWS)",
+                "timestamp": "2024-01-08T09:45:00Z",
+                "icon": "assign"
+            },
+            {
+                "action": "Initial response - temporary measures",
+                "department": "Department of Drinking Water and Sanitation (DDWS)",
+                "timestamp": "2024-01-09T08:00:00Z",
+                "icon": "response"
+            },
+            {
+                "action": "Escalated due to health risk",
+                "department": "Ranchi Municipal Corporation (RMC)",
+                "timestamp": "2024-01-10T11:30:00Z",
+                "icon": "escalate"
+            },
+            {
+                "action": "Emergency cleanup initiated",
+                "department": "Ranchi Municipal Corporation (RMC)",
+                "timestamp": "2024-01-10T14:00:00Z",
+                "icon": "cleanup"
+            },
+            {
+                "action": "Issue resolved - system restored",
+                "department": "Ranchi Municipal Corporation (RMC)",
+                "timestamp": "2024-01-12T16:00:00Z",
+                "icon": "resolve"
+            }
+        ],
+        "populationAffected": 1000,
+        "location": "Sitaramdera, Jamshedpur"
+    },
+    {
+        "id": "ESC-2024-004",
+        "issueId": 15,
+        "title": "Electrical Infrastructure Emergency",
+        "severity": "Critical",
+        "status": "Resolved",
+        "department": "Jharkhand Bijli Vitaran Nigam Limited (JBVNL)",
+        "transferredTo": "Jharkhand State Disaster Management Authority",
+        "escalatedBy": "Power Grid Authority",
+        "escalatedDate": "2024-01-05T20:15:00Z",
+        "reason": "Critical infrastructure failure - Mass outage",
+        "resolvedDate": "2024-01-07T10:30:00Z",
+        "timeline": [
+            {
+                "action": "Transformer failure reported",
+                "department": "System",
+                "timestamp": "2024-01-05T19:30:00Z",
+                "icon": "report"
+            },
+            {
+                "action": "Emergency crew dispatched",
+                "department": "Jharkhand Bijli Vitaran Nigam Limited (JBVNL)",
+                "timestamp": "2024-01-05T19:45:00Z",
+                "icon": "dispatch"
+            },
+            {
+                "action": "Escalated to Emergency Management",
+                "department": "Jharkhand State Disaster Management Authority",
+                "timestamp": "2024-01-05T20:15:00Z",
+                "icon": "escalate"
+            },
+            {
+                "action": "Backup power arranged",
+                "department": "Jharkhand State Disaster Management Authority",
+                "timestamp": "2024-01-05T22:00:00Z",
+                "icon": "backup"
+            },
+            {
+                "action": "New transformer installed",
+                "department": "Jharkhand State Disaster Management Authority",
+                "timestamp": "2024-01-07T08:00:00Z",
+                "icon": "install"
+            },
+            {
+                "action": "Power fully restored",
+                "department": "Jharkhand State Disaster Management Authority",
+                "timestamp": "2024-01-07T10:30:00Z",
+                "icon": "resolve"
+            }
+        ],
+        "populationAffected": 2500,
+        "location": "Hindpiri, Ranchi"
+    }
+]

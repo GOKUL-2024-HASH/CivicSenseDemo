@@ -1,0 +1,329 @@
+.fake-reports-container {
+    display: flex;
+    height: 100vh;
+    font-family: "Poppins", sans-serif;
+    background: #f5f6fa;
+    color: #333;
+    padding-left: 300px;
+    overflow: hidden;
+}
+
+.reports-list {
+    width: 400px;
+    background: #fff;
+    border-right: 2px solid #ddd;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.reports-list h2 {
+    margin-bottom: 15px;
+    color: #1e3a8a;
+}
+
+.report-item {
+    padding: 15px;
+    margin-bottom: 12px;
+    background: #f9fafb;
+    border-radius: 12px;
+    cursor: pointer;
+    border: 1px solid #eee;
+    transition: all 0.2s;
+}
+
+.report-item:hover {
+    background: #eef3ff;
+}
+
+.report-item.active {
+    border: 2px solid #1e3a8a;
+    background: #dde8ff;
+}
+
+.report-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin: 8px 0;
+}
+
+.pill {
+    padding: 4px 10px;
+    border-radius: 14px;
+    font-size: 12px;
+    color: #000000;
+    font-weight: 500;
+}
+
+.pill.status.confirmed-fake {
+    background: #e74c3c;
+}
+
+.pill.status.under-review {
+    background: #f1c40f;
+}
+
+.pill.type {
+    background: #3498db;
+}
+
+.pill.confidence {
+    background: #2ecc71;
+}
+
+.report-details {
+    flex: 1;
+    padding: 30px;
+    overflow-y: auto;
+    background: #e3eaff;
+}
+
+/* Report Info Header */
+.report-info-header {
+    background: #ffffff;
+    color: rgb(0, 0, 0);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 8px 32px rgba(102, 126, 234, 0.3);
+}
+
+.report-info-header h2 {
+    margin: 0 0 20px 0;
+    font-size: 24px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.report-info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+}
+
+.info-item {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 12px 16px;
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.info-item .label {
+    font-size: 12px;
+    font-weight: 500;
+    opacity: 0.8;
+    margin-bottom: 4px;
+}
+
+.info-item .value {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Detail Sections */
+.detail-section {
+    background: #fff;
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e8ecf4;
+    transition: all 0.3s ease;
+    overflow: hidden;
+    /* Prevent content overflow */
+}
+
+.detail-section:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+.detail-section h3 {
+    margin: 0 0 16px 0;
+    color: #1e3a8a;
+    font-size: 18px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #f0f2f8;
+}
+
+.detail-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    /* one full-width column */
+    gap: 10px;
+    width: 100%;
+    /* Fixed: was 90% */
+    max-width: 100%;
+    /* Fixed: was 90% */
+    box-sizing: border-box;
+}
+
+.detail-item {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.detail-item .label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.detail-item .value {
+    font-size: 14px;
+    color: #334155;
+    line-height: 1.5;
+    padding: 8px 12px;
+    background: #f8fafc;
+    border-radius: 8px;
+    border-left: 3px solid #e2e8f0;
+    word-wrap: break-word;
+    /* Added: handle long text */
+    overflow-wrap: break-word;
+    /* Added: handle long text */
+}
+
+.detail-item,
+.info-item,
+.detail-grid,
+.analysis-details {
+    text-align: left;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+.detail-item .value,
+.info-item .value,
+.detail-grid .value,
+.analysis-details .value {
+    width: 100%;
+    /* Fixed: was 130% */
+    display: block;
+    text-align: left;
+    box-sizing: border-box;
+}
+
+/* Image Analysis Section */
+.image-analysis-section .detail-grid {
+    grid-template-columns: 200px 1fr;
+    gap: 20px;
+}
+
+.image-placeholder {
+    width: 100%;
+    height: 150px;
+    background: linear-gradient(45deg, #f1f5f9, #e2e8f0);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #64748b;
+    font-size: 14px;
+    border: 2px dashed #cbd5e1;
+}
+
+.analysis-details .value {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+}
+
+/* User Profile Section - Suspicious styling */
+.user-profile-section.suspicious {
+    border: 2px solid #ef4444;
+    background: linear-gradient(135deg, #fef2f2 0%, #fff 100%);
+}
+
+.user-profile-section.suspicious h3 {
+    color: #dc2626;
+}
+
+/* Special value styling */
+.value.positive {
+    color: #059669;
+    font-weight: 600;
+}
+
+.value.negative {
+    color: #dc2626;
+    font-weight: 600;
+}
+
+.value.warning {
+    color: #d97706;
+    font-weight: 600;
+}
+
+/* No selection message */
+.no-selection {
+    font-size: 18px;
+    color: #64748b;
+    text-align: center;
+    margin-top: 100px;
+    padding: 40px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* Indicators list styling */
+.indicators-list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    width: 100%;
+}
+
+.indicator-item {
+    background: #fef3c7;
+    color: #92400e;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    border-left: 3px solid #f59e0b;
+    width: 100%;
+    /* Fixed: was 270% */
+    box-sizing: border-box;
+    /* Added: include padding in width */
+    word-wrap: break-word;
+    /* Added: handle long text */
+    overflow-wrap: break-word;
+    /* Added: handle long text */
+}
+
+/* Action badges */
+.action-badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+    margin-right: 8px;
+    margin-bottom: 4px;
+}
+
+.action-badge.removed {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.action-badge.contacted {
+    background: #dbeafe;
+    color: #2563eb;
+}
+
+.action-badge.suspended {
+    background: #ffd6e2;
+    color: #ff0000;
+}
